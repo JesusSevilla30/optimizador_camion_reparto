@@ -1,7 +1,0 @@
-﻿algoritmo,paquete,peso_paquete,beneficio_paquete,peso_total,beneficio_total,capacidad_restante,tiempo_segundos,garantia_optimalidad
-fuerza bruta,B,20,100,50,220,0,0.00011180000001331791,True
-fuerza bruta,C,30,120,50,220,0,0.00011180000001331791,True
-programacion dinamica,B,20,100,50,220,0,8.919999982026638e-05,True
-programacion dinamica,C,30,120,50,220,0,8.919999982026638e-05,True
-voraz,A,10,60,30,160,20,4.2800000301213004e-05,False
-voraz,B,20,100,30,160,20,4.2800000301213004e-05,False

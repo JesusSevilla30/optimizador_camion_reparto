@@ -1,0 +1,406 @@
+algoritmo,cantidad_paquetes,capacidad,semilla,repeticion,estado,factible,beneficio_total,peso_total,tiempo_segundos,garantia_optimalidad
+fuerza bruta,10,50,11,1,optima,True,385,49,0.0011353999998391373,True
+programacion dinamica,10,50,11,1,optima,True,385,49,0.00012570000035339035,True
+voraz,10,50,11,1,factible sin garantia de optimalidad,True,385,49,3.689999994094251e-05,False
+fuerza bruta,10,50,11,2,optima,True,385,49,0.0010902999993049889,True
+programacion dinamica,10,50,11,2,optima,True,385,49,9.190000037051504e-05,True
+voraz,10,50,11,2,factible sin garantia de optimalidad,True,385,49,1.4599999303754885e-05,False
+fuerza bruta,10,50,11,3,optima,True,385,49,0.0010540000002947636,True
+programacion dinamica,10,50,11,3,optima,True,385,49,0.00011220000033063116,True
+voraz,10,50,11,3,factible sin garantia de optimalidad,True,385,49,1.4199999895936344e-05,False
+fuerza bruta,10,50,11,4,optima,True,385,49,0.001151899999968009,True
+programacion dinamica,10,50,11,4,optima,True,385,49,8.459999935439555e-05,True
+voraz,10,50,11,4,factible sin garantia de optimalidad,True,385,49,1.3399999261309858e-05,False
+fuerza bruta,10,50,11,5,optima,True,385,49,0.0010884000002988614,True
+programacion dinamica,10,50,11,5,optima,True,385,49,8.350000007339986e-05,True
+voraz,10,50,11,5,factible sin garantia de optimalidad,True,385,49,1.2000000424450263e-05,False
+fuerza bruta,10,50,22,1,optima,True,308,41,0.001064099999894097,True
+programacion dinamica,10,50,22,1,optima,True,308,41,0.00010100000054080738,True
+voraz,10,50,22,1,factible sin garantia de optimalidad,True,302,29,1.4799999917158857e-05,False
+fuerza bruta,10,50,22,2,optima,True,308,41,0.0010678999997253413,True
+programacion dinamica,10,50,22,2,optima,True,308,41,9.779999982129084e-05,True
+voraz,10,50,22,2,factible sin garantia de optimalidad,True,302,29,1.3500000022759195e-05,False
+fuerza bruta,10,50,22,3,optima,True,308,41,0.0010228999999526422,True
+programacion dinamica,10,50,22,3,optima,True,308,41,8.539999998902204e-05,True
+voraz,10,50,22,3,factible sin garantia de optimalidad,True,302,29,1.0199999451288022e-05,False
+fuerza bruta,10,50,22,4,optima,True,308,41,0.0006068000002414919,True
+programacion dinamica,10,50,22,4,optima,True,308,41,5.890000011277152e-05,True
+voraz,10,50,22,4,factible sin garantia de optimalidad,True,302,29,6.299999768089037e-06,False
+fuerza bruta,10,50,22,5,optima,True,308,41,0.0006112000000939588,True
+programacion dinamica,10,50,22,5,optima,True,308,41,5.920000057813013e-05,True
+voraz,10,50,22,5,factible sin garantia de optimalidad,True,302,29,6.399999620043673e-06,False
+fuerza bruta,10,50,33,1,optima,True,173,37,0.000594699999965087,True
+programacion dinamica,10,50,33,1,optima,True,173,37,4.940000053466065e-05,True
+voraz,10,50,33,1,factible sin garantia de optimalidad,True,173,37,6.799999937356915e-06,False
+fuerza bruta,10,50,33,2,optima,True,173,37,0.0005989000001136446,True
+programacion dinamica,10,50,33,2,optima,True,173,37,4.979999994247919e-05,True
+voraz,10,50,33,2,factible sin garantia de optimalidad,True,173,37,5.9000003602704965e-06,False
+fuerza bruta,10,50,33,3,optima,True,173,37,0.0006020000000717118,True
+programacion dinamica,10,50,33,3,optima,True,173,37,4.799999987881165e-05,True
+voraz,10,50,33,3,factible sin garantia de optimalidad,True,173,37,6.100000064179767e-06,False
+fuerza bruta,10,50,33,4,optima,True,173,37,0.0006025000002409797,True
+programacion dinamica,10,50,33,4,optima,True,173,37,4.73000000056345e-05,True
+voraz,10,50,33,4,factible sin garantia de optimalidad,True,173,37,5.300000339047983e-06,False
+fuerza bruta,10,50,33,5,optima,True,173,37,0.0006017999994583079,True
+programacion dinamica,10,50,33,5,optima,True,173,37,4.8299999434675556e-05,True
+voraz,10,50,33,5,factible sin garantia de optimalidad,True,173,37,5.300000339047983e-06,False
+fuerza bruta,10,100,11,1,optima,True,432,97,0.0006275999994613812,True
+programacion dinamica,10,100,11,1,optima,True,432,97,0.00013519999993150122,True
+voraz,10,100,11,1,factible sin garantia de optimalidad,True,422,88,7.200000254670158e-06,False
+fuerza bruta,10,100,11,2,optima,True,432,97,0.0006143999999039806,True
+programacion dinamica,10,100,11,2,optima,True,432,97,0.00012510000033216784,True
+voraz,10,100,11,2,factible sin garantia de optimalidad,True,422,88,6.100000064179767e-06,False
+fuerza bruta,10,100,11,3,optima,True,432,97,0.0006061999993107747,True
+programacion dinamica,10,100,11,3,optima,True,432,97,0.0001289000001634122,True
+voraz,10,100,11,3,factible sin garantia de optimalidad,True,422,88,6.199999916134402e-06,False
+fuerza bruta,10,100,11,4,optima,True,432,97,0.0006118000001151813,True
+programacion dinamica,10,100,11,4,optima,True,432,97,0.0001216000000567874,True
+voraz,10,100,11,4,factible sin garantia de optimalidad,True,422,88,5.899999450775795e-06,False
+fuerza bruta,10,100,11,5,optima,True,432,97,0.0006138000007922528,True
+programacion dinamica,10,100,11,5,optima,True,432,97,0.00012179999976069666,True
+voraz,10,100,11,5,factible sin garantia de optimalidad,True,422,88,5.699999746866524e-06,False
+fuerza bruta,10,100,22,1,optima,True,478,100,0.0007084999997459818,True
+programacion dinamica,10,100,22,1,optima,True,478,100,0.0001968000005945214,True
+voraz,10,100,22,1,factible sin garantia de optimalidad,True,478,100,1.3300000318849925e-05,False
+fuerza bruta,10,100,22,2,optima,True,478,100,0.0010601000003589434,True
+programacion dinamica,10,100,22,2,optima,True,478,100,0.0001843999998527579,True
+voraz,10,100,22,2,factible sin garantia de optimalidad,True,478,100,1.2700000297627412e-05,False
+fuerza bruta,10,100,22,3,optima,True,478,100,0.0021215999995547463,True
+programacion dinamica,10,100,22,3,optima,True,478,100,0.00014199999986885814,True
+voraz,10,100,22,3,factible sin garantia de optimalidad,True,478,100,1.2000000424450263e-05,False
+fuerza bruta,10,100,22,4,optima,True,478,100,0.0011954999999943539,True
+programacion dinamica,10,100,22,4,optima,True,478,100,0.0003280000000813743,True
+voraz,10,100,22,4,factible sin garantia de optimalidad,True,478,100,1.6699999832781032e-05,False
+fuerza bruta,10,100,22,5,optima,True,478,100,0.0012159999996583792,True
+programacion dinamica,10,100,22,5,optima,True,478,100,0.00014430000010179356,True
+voraz,10,100,22,5,factible sin garantia de optimalidad,True,478,100,1.2000000424450263e-05,False
+fuerza bruta,10,100,33,1,optima,True,296,73,0.0006263000004764763,True
+programacion dinamica,10,100,33,1,optima,True,296,73,0.00011750000066967914,True
+voraz,10,100,33,1,factible sin garantia de optimalidad,True,296,73,7.100000402715523e-06,False
+fuerza bruta,10,100,33,2,optima,True,296,73,0.0006368000003931229,True
+programacion dinamica,10,100,33,2,optima,True,296,73,0.00011420000009820797,True
+voraz,10,100,33,2,factible sin garantia de optimalidad,True,296,73,6.8999997893115506e-06,False
+fuerza bruta,10,100,33,3,optima,True,296,73,0.0006250000005820766,True
+programacion dinamica,10,100,33,3,optima,True,296,73,0.00011309999990771757,True
+voraz,10,100,33,3,factible sin garantia de optimalidad,True,296,73,5.699999746866524e-06,False
+fuerza bruta,10,100,33,4,optima,True,296,73,0.0006391000006260583,True
+programacion dinamica,10,100,33,4,optima,True,296,73,0.00011249999988649506,True
+voraz,10,100,33,4,factible sin garantia de optimalidad,True,296,73,6.100000064179767e-06,False
+fuerza bruta,10,100,33,5,optima,True,296,73,0.0006942999998500454,True
+programacion dinamica,10,100,33,5,optima,True,296,73,0.00011679999988700729,True
+voraz,10,100,33,5,factible sin garantia de optimalidad,True,296,73,7.200000254670158e-06,False
+fuerza bruta,10,200,11,1,optima,True,691,168,0.0007649999997738632,True
+programacion dinamica,10,200,11,1,optima,True,691,168,0.0002989999993587844,True
+voraz,10,200,11,1,factible sin garantia de optimalidad,True,691,168,7.800000275892671e-06,False
+fuerza bruta,10,200,11,2,optima,True,691,168,0.0007730000006631599,True
+programacion dinamica,10,200,11,2,optima,True,691,168,0.0002875000000130967,True
+voraz,10,200,11,2,factible sin garantia de optimalidad,True,691,168,7.100000402715523e-06,False
+fuerza bruta,10,200,11,3,optima,True,691,168,0.0007286999998541432,True
+programacion dinamica,10,200,11,3,optima,True,691,168,0.00027909999971598154,True
+voraz,10,200,11,3,factible sin garantia de optimalidad,True,691,168,6.50000038149301e-06,False
+fuerza bruta,10,200,11,4,optima,True,691,168,0.0007214999995994731,True
+programacion dinamica,10,200,11,4,optima,True,691,168,0.00028020000081596663,True
+voraz,10,200,11,4,factible sin garantia de optimalidad,True,691,168,6.199999916134402e-06,False
+fuerza bruta,10,200,11,5,optima,True,691,168,0.0007138000000850298,True
+programacion dinamica,10,200,11,5,optima,True,691,168,0.0002718999994613114,True
+voraz,10,200,11,5,factible sin garantia de optimalidad,True,691,168,6.199999916134402e-06,False
+fuerza bruta,10,200,22,1,optima,True,645,195,0.0007512000001952401,True
+programacion dinamica,10,200,22,1,optima,True,645,195,0.000284000000647211,True
+voraz,10,200,22,1,factible sin garantia de optimalidad,True,595,188,7.100000402715523e-06,False
+fuerza bruta,10,200,22,2,optima,True,645,195,0.0007472000006600865,True
+programacion dinamica,10,200,22,2,optima,True,645,195,0.0002809999996316037,True
+voraz,10,200,22,2,factible sin garantia de optimalidad,True,595,188,6.299999768089037e-06,False
+fuerza bruta,10,200,22,3,optima,True,645,195,0.000812700000096811,True
+programacion dinamica,10,200,22,3,optima,True,645,195,0.0002880000001823646,True
+voraz,10,200,22,3,factible sin garantia de optimalidad,True,595,188,6.70000008540228e-06,False
+fuerza bruta,10,200,22,4,optima,True,645,195,0.0007515999996030587,True
+programacion dinamica,10,200,22,4,optima,True,645,195,0.0002916000003096997,True
+voraz,10,200,22,4,factible sin garantia de optimalidad,True,595,188,6.400000529538374e-06,False
+fuerza bruta,10,200,22,5,optima,True,645,195,0.0013380000000324799,True
+programacion dinamica,10,200,22,5,optima,True,645,195,0.0005009999995309045,True
+voraz,10,200,22,5,factible sin garantia de optimalidad,True,595,188,1.759999940986745e-05,False
+fuerza bruta,10,200,33,1,optima,True,493,200,0.0010178000002269982,True
+programacion dinamica,10,200,33,1,optima,True,493,200,0.0002930999999080086,True
+voraz,10,200,33,1,factible sin garantia de optimalidad,True,454,157,1.1399999493733048e-05,False
+fuerza bruta,10,200,33,2,optima,True,493,200,0.0006766000005882233,True
+programacion dinamica,10,200,33,2,optima,True,493,200,0.00028340000062598847,True
+voraz,10,200,33,2,factible sin garantia de optimalidad,True,454,157,6.799999937356915e-06,False
+fuerza bruta,10,200,33,3,optima,True,493,200,0.000698499999998603,True
+programacion dinamica,10,200,33,3,optima,True,493,200,0.0002739000001383829,True
+voraz,10,200,33,3,factible sin garantia de optimalidad,True,454,157,5.9000003602704965e-06,False
+fuerza bruta,10,200,33,4,optima,True,493,200,0.0007059999998091371,True
+programacion dinamica,10,200,33,4,optima,True,493,200,0.00027709999994840473,True
+voraz,10,200,33,4,factible sin garantia de optimalidad,True,454,157,6.300000677583739e-06,False
+fuerza bruta,10,200,33,5,optima,True,493,200,0.0006715999998050393,True
+programacion dinamica,10,200,33,5,optima,True,493,200,0.0002661000007719849,True
+voraz,10,200,33,5,factible sin garantia de optimalidad,True,454,157,6.000000212225132e-06,False
+fuerza bruta,15,50,11,1,optima,True,423,42,0.02280849999988277,True
+programacion dinamica,15,50,11,1,optima,True,423,42,9.099999988393392e-05,True
+voraz,15,50,11,1,factible sin garantia de optimalidad,True,406,31,1.2000000424450263e-05,False
+fuerza bruta,15,50,11,2,optima,True,423,42,0.023725199999717006,True
+programacion dinamica,15,50,11,2,optima,True,423,42,9.030000001075678e-05,True
+voraz,15,50,11,2,factible sin garantia de optimalidad,True,406,31,1.249999968422344e-05,False
+fuerza bruta,15,50,11,3,optima,True,423,42,0.02494620000015857,True
+programacion dinamica,15,50,11,3,optima,True,423,42,8.820000039122533e-05,True
+voraz,15,50,11,3,factible sin garantia de optimalidad,True,406,31,1.3099999705445953e-05,False
+fuerza bruta,15,50,11,4,optima,True,423,42,0.14756099999976868,True
+programacion dinamica,15,50,11,4,optima,True,423,42,0.00010030000066763023,True
+voraz,15,50,11,4,factible sin garantia de optimalidad,True,406,31,1.7899999875226058e-05,False
+fuerza bruta,15,50,11,5,optima,True,423,42,0.039374799999677634,True
+programacion dinamica,15,50,11,5,optima,True,423,42,9.310000041296007e-05,True
+voraz,15,50,11,5,factible sin garantia de optimalidad,True,406,31,1.6699999832781032e-05,False
+fuerza bruta,15,50,22,1,optima,True,308,41,0.023010299999441486,True
+programacion dinamica,15,50,22,1,optima,True,308,41,9.250000039173756e-05,True
+voraz,15,50,22,1,factible sin garantia de optimalidad,True,302,29,1.4199999895936344e-05,False
+fuerza bruta,15,50,22,2,optima,True,308,41,0.024795399999675283,True
+programacion dinamica,15,50,22,2,optima,True,308,41,9.159999990515644e-05,True
+voraz,15,50,22,2,factible sin garantia de optimalidad,True,302,29,1.2100000276404899e-05,False
+fuerza bruta,15,50,22,3,optima,True,308,41,0.024681799999598297,True
+programacion dinamica,15,50,22,3,optima,True,308,41,8.84000000951346e-05,True
+voraz,15,50,22,3,factible sin garantia de optimalidad,True,302,29,1.340000017080456e-05,False
+fuerza bruta,15,50,22,4,optima,True,308,41,0.023168900000200665,True
+programacion dinamica,15,50,22,4,optima,True,308,41,8.690000049682567e-05,True
+voraz,15,50,22,4,factible sin garantia de optimalidad,True,302,29,1.2299999980314169e-05,False
+fuerza bruta,15,50,22,5,optima,True,308,41,0.023337799999353592,True
+programacion dinamica,15,50,22,5,optima,True,308,41,8.70000003487803e-05,True
+voraz,15,50,22,5,factible sin garantia de optimalidad,True,302,29,1.1699999959091656e-05,False
+fuerza bruta,15,50,33,1,optima,True,173,37,0.022943399999348912,True
+programacion dinamica,15,50,33,1,optima,True,173,37,7.570000070700189e-05,True
+voraz,15,50,33,1,factible sin garantia de optimalidad,True,173,37,1.2200000128359534e-05,False
+fuerza bruta,15,50,33,2,optima,True,173,37,0.04183279999961087,True
+programacion dinamica,15,50,33,2,optima,True,173,37,8.81000005392707e-05,True
+voraz,15,50,33,2,factible sin garantia de optimalidad,True,173,37,1.7299999854003545e-05,False
+fuerza bruta,15,50,33,3,optima,True,173,37,0.037324000000808155,True
+programacion dinamica,15,50,33,3,optima,True,173,37,0.00010899999961111462,True
+voraz,15,50,33,3,factible sin garantia de optimalidad,True,173,37,5.880000026081689e-05,False
+fuerza bruta,15,50,33,4,optima,True,173,37,0.028260099999897648,True
+programacion dinamica,15,50,33,4,optima,True,173,37,0.00011529999937920365,True
+voraz,15,50,33,4,factible sin garantia de optimalidad,True,173,37,7.700000060140155e-05,False
+fuerza bruta,15,50,33,5,optima,True,173,37,0.03796090000014374,True
+programacion dinamica,15,50,33,5,optima,True,173,37,0.00012520000018412247,True
+voraz,15,50,33,5,factible sin garantia de optimalidad,True,173,37,2.370000038354192e-05,False
+fuerza bruta,15,100,11,1,optima,True,575,94,0.027493099999446713,True
+programacion dinamica,15,100,11,1,optima,True,575,94,0.00035630000002129236,True
+voraz,15,100,11,1,factible sin garantia de optimalidad,True,575,94,4.189999981463188e-05,False
+fuerza bruta,15,100,11,2,optima,True,575,94,0.03791140000066662,True
+programacion dinamica,15,100,11,2,optima,True,575,94,0.00031800000033399556,True
+voraz,15,100,11,2,factible sin garantia de optimalidad,True,575,94,2.6000000616477337e-05,False
+fuerza bruta,15,100,11,3,optima,True,575,94,0.026435699999638018,True
+programacion dinamica,15,100,11,3,optima,True,575,94,0.00020080000012967503,True
+voraz,15,100,11,3,factible sin garantia de optimalidad,True,575,94,1.6699999832781032e-05,False
+fuerza bruta,15,100,11,4,optima,True,575,94,0.024942299999565876,True
+programacion dinamica,15,100,11,4,optima,True,575,94,0.00019729999985429458,True
+voraz,15,100,11,4,factible sin garantia de optimalidad,True,575,94,1.5500000699830707e-05,False
+fuerza bruta,15,100,11,5,optima,True,575,94,0.02470389999962208,True
+programacion dinamica,15,100,11,5,optima,True,575,94,0.0002043999993475154,True
+voraz,15,100,11,5,factible sin garantia de optimalidad,True,575,94,1.650000012887176e-05,False
+fuerza bruta,15,100,22,1,optima,True,479,99,0.0246023999998215,True
+programacion dinamica,15,100,22,1,optima,True,479,99,0.00020450000010896474,True
+voraz,15,100,22,1,factible sin garantia de optimalidad,True,479,99,1.6400000276917126e-05,False
+fuerza bruta,15,100,22,2,optima,True,479,99,0.024499300000570656,True
+programacion dinamica,15,100,22,2,optima,True,479,99,0.00019299999985378236,True
+voraz,15,100,22,2,factible sin garantia de optimalidad,True,479,99,1.52000002344721e-05,False
+fuerza bruta,15,100,22,3,optima,True,479,99,0.02944409999963682,True
+programacion dinamica,15,100,22,3,optima,True,479,99,0.0002006999993682257,True
+voraz,15,100,22,3,factible sin garantia de optimalidad,True,479,99,1.6599999980826396e-05,False
+fuerza bruta,15,100,22,4,optima,True,479,99,0.027703799999471812,True
+programacion dinamica,15,100,22,4,optima,True,479,99,0.00020320000021456508,True
+voraz,15,100,22,4,factible sin garantia de optimalidad,True,479,99,1.700000029813964e-05,False
+fuerza bruta,15,100,22,5,optima,True,479,99,0.024221700000452984,True
+programacion dinamica,15,100,22,5,optima,True,479,99,0.0002142000003004796,True
+voraz,15,100,22,5,factible sin garantia de optimalidad,True,479,99,2.550000044720946e-05,False
+fuerza bruta,15,100,33,1,optima,True,306,77,0.025741499999639927,True
+programacion dinamica,15,100,33,1,optima,True,306,77,0.00018279999949299963,True
+voraz,15,100,33,1,factible sin garantia de optimalidad,True,296,73,3.4699999559961725e-05,False
+fuerza bruta,15,100,33,2,optima,True,306,77,0.05148000000008324,True
+programacion dinamica,15,100,33,2,optima,True,306,77,0.0002918999998655636,True
+voraz,15,100,33,2,factible sin garantia de optimalidad,True,296,73,2.319999930477934e-05,False
+fuerza bruta,15,100,33,3,optima,True,306,77,0.054604299999482464,True
+programacion dinamica,15,100,33,3,optima,True,306,77,0.00026679999973566737,True
+voraz,15,100,33,3,factible sin garantia de optimalidad,True,296,73,2.519999998185085e-05,False
+fuerza bruta,15,100,33,4,optima,True,306,77,0.039430300000276475,True
+programacion dinamica,15,100,33,4,optima,True,306,77,0.0003544999999576248,True
+voraz,15,100,33,4,factible sin garantia de optimalidad,True,296,73,3.119999928458128e-05,False
+fuerza bruta,15,100,33,5,optima,True,306,77,0.03342939999947703,True
+programacion dinamica,15,100,33,5,optima,True,306,77,0.0005750000000261934,True
+voraz,15,100,33,5,factible sin garantia de optimalidad,True,296,73,3.3400000575056765e-05,False
+fuerza bruta,15,200,11,1,optima,True,890,200,0.03194520000033663,True
+programacion dinamica,15,200,11,1,optima,True,890,200,0.00045570000020234147,True
+voraz,15,200,11,1,factible sin garantia de optimalidad,True,844,174,1.919999976962572e-05,False
+fuerza bruta,15,200,11,2,optima,True,890,200,0.028280999999878986,True
+programacion dinamica,15,200,11,2,optima,True,890,200,0.00044359999992593657,True
+voraz,15,200,11,2,factible sin garantia de optimalidad,True,844,174,1.8599999748403206e-05,False
+fuerza bruta,15,200,11,3,optima,True,890,200,0.03893869999956223,True
+programacion dinamica,15,200,11,3,optima,True,890,200,0.0008570999998482876,True
+voraz,15,200,11,3,factible sin garantia de optimalidad,True,844,174,3.169999945384916e-05,False
+fuerza bruta,15,200,11,4,optima,True,890,200,0.04484799999954703,True
+programacion dinamica,15,200,11,4,optima,True,890,200,0.0008136000005833921,True
+voraz,15,200,11,4,factible sin garantia de optimalidad,True,844,174,3.319999996165279e-05,False
+fuerza bruta,15,200,11,5,optima,True,890,200,0.03696889999991981,True
+programacion dinamica,15,200,11,5,optima,True,890,200,0.0009314999997513951,True
+voraz,15,200,11,5,factible sin garantia de optimalidad,True,844,174,3.130000004603062e-05,False
+fuerza bruta,15,200,22,1,optima,True,655,170,0.04138669999974809,True
+programacion dinamica,15,200,22,1,optima,True,655,170,0.0006384999996953411,True
+voraz,15,200,22,1,factible sin garantia de optimalidad,True,655,170,2.9099999665049836e-05,False
+fuerza bruta,15,200,22,2,optima,True,655,170,0.03915979999965202,True
+programacion dinamica,15,200,22,2,optima,True,655,170,0.0006798000003982452,True
+voraz,15,200,22,2,factible sin garantia de optimalidad,True,655,170,2.9200000426499173e-05,False
+fuerza bruta,15,200,22,3,optima,True,655,170,0.03471759999956703,True
+programacion dinamica,15,200,22,3,optima,True,655,170,0.0004687000000558328,True
+voraz,15,200,22,3,factible sin garantia de optimalidad,True,655,170,1.919999976962572e-05,False
+fuerza bruta,15,200,22,4,optima,True,655,170,0.030063000000154716,True
+programacion dinamica,15,200,22,4,optima,True,655,170,0.0005563000004258356,True
+voraz,15,200,22,4,factible sin garantia de optimalidad,True,655,170,2.049999966402538e-05,False
+fuerza bruta,15,200,22,5,optima,True,655,170,0.026063199999953213,True
+programacion dinamica,15,200,22,5,optima,True,655,170,0.00045569999929284677,True
+voraz,15,200,22,5,factible sin garantia de optimalidad,True,655,170,1.849999989644857e-05,False
+fuerza bruta,15,200,33,1,optima,True,587,197,0.032221400000707945,True
+programacion dinamica,15,200,33,1,optima,True,587,197,0.0006204000001162058,True
+voraz,15,200,33,1,factible sin garantia de optimalidad,True,535,152,2.7799999770650174e-05,False
+fuerza bruta,15,200,33,2,optima,True,587,197,0.034462199999325094,True
+programacion dinamica,15,200,33,2,optima,True,587,197,0.0010910000000876607,True
+voraz,15,200,33,2,factible sin garantia de optimalidad,True,535,152,1.7700000171316788e-05,False
+fuerza bruta,15,200,33,3,optima,True,587,197,0.030047100000047067,True
+programacion dinamica,15,200,33,3,optima,True,587,197,0.00041909999981726287,True
+voraz,15,200,33,3,factible sin garantia de optimalidad,True,535,152,1.810000048863003e-05,False
+fuerza bruta,15,200,33,4,optima,True,587,197,0.034833400000024994,True
+programacion dinamica,15,200,33,4,optima,True,587,197,0.0010134000003745314,True
+voraz,15,200,33,4,factible sin garantia de optimalidad,True,535,152,5.200000032345997e-05,False
+fuerza bruta,15,200,33,5,optima,True,587,197,0.03256469999996625,True
+programacion dinamica,15,200,33,5,optima,True,587,197,0.000991500000054657,True
+voraz,15,200,33,5,factible sin garantia de optimalidad,True,535,152,2.680000034160912e-05,False
+fuerza bruta,20,50,11,1,optima,True,636,46,1.102519900000516,True
+programacion dinamica,20,50,11,1,optima,True,636,46,0.00016619999951217324,True
+voraz,20,50,11,1,factible sin garantia de optimalidad,True,607,47,2.2500000341096893e-05,False
+fuerza bruta,20,50,11,2,optima,True,636,46,1.0714073999997709,True
+programacion dinamica,20,50,11,2,optima,True,636,46,0.00013839999974152306,True
+voraz,20,50,11,2,factible sin garantia de optimalidad,True,607,47,1.8999999156221747e-05,False
+fuerza bruta,20,50,11,3,optima,True,636,46,1.195051599999715,True
+programacion dinamica,20,50,11,3,optima,True,636,46,0.00013649999982590089,True
+voraz,20,50,11,3,factible sin garantia de optimalidad,True,607,47,1.900000006571645e-05,False
+fuerza bruta,20,50,11,4,optima,True,636,46,1.2187722000007852,True
+programacion dinamica,20,50,11,4,optima,True,636,46,0.00013930000022810418,True
+voraz,20,50,11,4,factible sin garantia de optimalidad,True,607,47,1.9600000086938962e-05,False
+fuerza bruta,20,50,11,5,optima,True,636,46,1.074164299999211,True
+programacion dinamica,20,50,11,5,optima,True,636,46,0.0001449999999749707,True
+voraz,20,50,11,5,factible sin garantia de optimalidad,True,607,47,1.900000006571645e-05,False
+fuerza bruta,20,50,22,1,optima,True,568,34,1.0151183999996647,True
+programacion dinamica,20,50,22,1,optima,True,568,34,0.00012900000001536682,True
+voraz,20,50,22,1,factible sin garantia de optimalidad,True,568,34,1.8199999431089964e-05,False
+fuerza bruta,20,50,22,2,optima,True,568,34,0.8735001000004559,True
+programacion dinamica,20,50,22,2,optima,True,568,34,0.00012510000033216784,True
+voraz,20,50,22,2,factible sin garantia de optimalidad,True,568,34,1.8600000657897908e-05,False
+fuerza bruta,20,50,22,3,optima,True,568,34,1.0025642000000516,True
+programacion dinamica,20,50,22,3,optima,True,568,34,0.0001275000004170579,True
+voraz,20,50,22,3,factible sin garantia de optimalidad,True,568,34,1.9699999938893598e-05,False
+fuerza bruta,20,50,22,4,optima,True,568,34,0.9914711999999781,True
+programacion dinamica,20,50,22,4,optima,True,568,34,0.00012719999995169928,True
+voraz,20,50,22,4,factible sin garantia de optimalidad,True,568,34,1.8400000044493936e-05,False
+fuerza bruta,20,50,22,5,optima,True,568,34,1.0608431000000564,True
+programacion dinamica,20,50,22,5,optima,True,568,34,0.00019320000046718633,True
+voraz,20,50,22,5,factible sin garantia de optimalidad,True,568,34,1.9300000531075057e-05,False
+fuerza bruta,20,50,33,1,optima,True,173,37,1.1279618999997183,True
+programacion dinamica,20,50,33,1,optima,True,173,37,0.0001700000002529123,True
+voraz,20,50,33,1,factible sin garantia de optimalidad,True,173,37,1.9600000086938962e-05,False
+fuerza bruta,20,50,33,2,optima,True,173,37,2.0666821000004347,True
+programacion dinamica,20,50,33,2,optima,True,173,37,0.00032449999980599387,True
+voraz,20,50,33,2,factible sin garantia de optimalidad,True,173,37,4.1199999941454735e-05,False
+fuerza bruta,20,50,33,3,optima,True,173,37,1.1926344000003155,True
+programacion dinamica,20,50,33,3,optima,True,173,37,0.0005397999993874691,True
+voraz,20,50,33,3,factible sin garantia de optimalidad,True,173,37,2.010000025620684e-05,False
+fuerza bruta,20,50,33,4,optima,True,173,37,1.1665505999999368,True
+programacion dinamica,20,50,33,4,optima,True,173,37,0.00010520000068936497,True
+voraz,20,50,33,4,factible sin garantia de optimalidad,True,173,37,1.9800000700342935e-05,False
+fuerza bruta,20,50,33,5,optima,True,173,37,1.0525831999993898,True
+programacion dinamica,20,50,33,5,optima,True,173,37,0.00010310000016033882,True
+voraz,20,50,33,5,factible sin garantia de optimalidad,True,173,37,1.9099999917671084e-05,False
+fuerza bruta,20,100,11,1,optima,True,921,99,0.9271743999997852,True
+programacion dinamica,20,100,11,1,optima,True,921,99,0.0002886000002035871,True
+voraz,20,100,11,1,factible sin garantia de optimalidad,True,899,92,2.080000012938399e-05,False
+fuerza bruta,20,100,11,2,optima,True,921,99,1.1702660999999352,True
+programacion dinamica,20,100,11,2,optima,True,921,99,0.000780099999246886,True
+voraz,20,100,11,2,factible sin garantia de optimalidad,True,899,92,2.7999999474559445e-05,False
+fuerza bruta,20,100,11,3,optima,True,921,99,1.118765600000188,True
+programacion dinamica,20,100,11,3,optima,True,921,99,0.00027689999933500076,True
+voraz,20,100,11,3,factible sin garantia de optimalidad,True,899,92,2.080000012938399e-05,False
+fuerza bruta,20,100,11,4,optima,True,921,99,1.2868235999994795,True
+programacion dinamica,20,100,11,4,optima,True,921,99,0.001349399999526213,True
+voraz,20,100,11,4,factible sin garantia de optimalidad,True,899,92,3.910000032192329e-05,False
+fuerza bruta,20,100,11,5,optima,True,921,99,1.4824275000000853,True
+programacion dinamica,20,100,11,5,optima,True,921,99,0.0008988999998109648,True
+voraz,20,100,11,5,factible sin garantia de optimalidad,True,899,92,0.00011079999967478216,False
+fuerza bruta,20,100,22,1,optima,True,739,92,1.810753300000215,True
+programacion dinamica,20,100,22,1,optima,True,739,92,0.00047200000062730396,True
+voraz,20,100,22,1,factible sin garantia de optimalidad,True,739,92,3.6100000215810724e-05,False
+fuerza bruta,20,100,22,2,optima,True,739,92,1.3566374000001815,True
+programacion dinamica,20,100,22,2,optima,True,739,92,0.00028279999969527125,True
+voraz,20,100,22,2,factible sin garantia de optimalidad,True,739,92,1.9699999938893598e-05,False
+fuerza bruta,20,100,22,3,optima,True,739,92,0.9832992000001468,True
+programacion dinamica,20,100,22,3,optima,True,739,92,0.00026219999926979654,True
+voraz,20,100,22,3,factible sin garantia de optimalidad,True,739,92,1.8200000340584666e-05,False
+fuerza bruta,20,100,22,4,optima,True,739,92,0.9075023000004876,True
+programacion dinamica,20,100,22,4,optima,True,739,92,0.00026280000020051375,True
+voraz,20,100,22,4,factible sin garantia de optimalidad,True,739,92,1.8900000213761814e-05,False
+fuerza bruta,20,100,22,5,optima,True,739,92,1.0091567999998006,True
+programacion dinamica,20,100,22,5,optima,True,739,92,0.00026279999929101905,True
+voraz,20,100,22,5,factible sin garantia de optimalidad,True,739,92,1.8200000340584666e-05,False
+fuerza bruta,20,100,33,1,optima,True,316,78,0.8802999999998065,True
+programacion dinamica,20,100,33,1,optima,True,316,78,0.00022149999949760968,True
+voraz,20,100,33,1,factible sin garantia de optimalidad,True,316,78,1.849999989644857e-05,False
+fuerza bruta,20,100,33,2,optima,True,316,78,0.8822364999996353,True
+programacion dinamica,20,100,33,2,optima,True,316,78,0.0002282999994349666,True
+voraz,20,100,33,2,factible sin garantia de optimalidad,True,316,78,1.900000006571645e-05,False
+fuerza bruta,20,100,33,3,optima,True,316,78,1.1522127999996883,True
+programacion dinamica,20,100,33,3,optima,True,316,78,0.0002375999993091682,True
+voraz,20,100,33,3,factible sin garantia de optimalidad,True,316,78,2.029999996011611e-05,False
+fuerza bruta,20,100,33,4,optima,True,316,78,0.8691800000005969,True
+programacion dinamica,20,100,33,4,optima,True,316,78,0.00023230000078910962,True
+voraz,20,100,33,4,factible sin garantia de optimalidad,True,316,78,1.849999989644857e-05,False
+fuerza bruta,20,100,33,5,optima,True,316,78,0.8748562999999194,True
+programacion dinamica,20,100,33,5,optima,True,316,78,0.0003378999999767984,True
+voraz,20,100,33,5,factible sin garantia de optimalidad,True,316,78,2.519999998185085e-05,False
+fuerza bruta,20,200,11,1,optima,True,1227,198,0.9071051000000807,True
+programacion dinamica,20,200,11,1,optima,True,1227,198,0.0006222000001798733,True
+voraz,20,200,11,1,factible sin garantia de optimalidad,True,1215,184,1.9800000700342935e-05,False
+fuerza bruta,20,200,11,2,optima,True,1227,198,0.9708338000000367,True
+programacion dinamica,20,200,11,2,optima,True,1227,198,0.0005983999999443768,True
+voraz,20,200,11,2,factible sin garantia de optimalidad,True,1215,184,1.9600000086938962e-05,False
+fuerza bruta,20,200,11,3,optima,True,1227,198,1.1203065999998216,True
+programacion dinamica,20,200,11,3,optima,True,1227,198,0.0009096000003410154,True
+voraz,20,200,11,3,factible sin garantia de optimalidad,True,1215,184,2.860000040527666e-05,False
+fuerza bruta,20,200,11,4,optima,True,1227,198,1.1284856000002037,True
+programacion dinamica,20,200,11,4,optima,True,1227,198,0.0005969000003460678,True
+voraz,20,200,11,4,factible sin garantia de optimalidad,True,1215,184,2.0200000108161476e-05,False
+fuerza bruta,20,200,11,5,optima,True,1227,198,0.9467675000005329,True
+programacion dinamica,20,200,11,5,optima,True,1227,198,0.0006032000001141569,True
+voraz,20,200,11,5,factible sin garantia de optimalidad,True,1215,184,2.069999936793465e-05,False
+fuerza bruta,20,200,22,1,optima,True,995,190,1.036816199999521,True
+programacion dinamica,20,200,22,1,optima,True,995,190,0.0006049999992683297,True
+voraz,20,200,22,1,factible sin garantia de optimalidad,True,995,190,2.069999936793465e-05,False
+fuerza bruta,20,200,22,2,optima,True,995,190,1.1969882999992478,True
+programacion dinamica,20,200,22,2,optima,True,995,190,0.0005778999993708567,True
+voraz,20,200,22,2,factible sin garantia de optimalidad,True,995,190,1.8699999600357842e-05,False
+fuerza bruta,20,200,22,3,optima,True,995,190,1.2853117000004204,True
+programacion dinamica,20,200,22,3,optima,True,995,190,0.0007599999999001739,True
+voraz,20,200,22,3,factible sin garantia de optimalidad,True,995,190,2.210000002378365e-05,False
+fuerza bruta,20,200,22,4,optima,True,995,190,1.1501413000005414,True
+programacion dinamica,20,200,22,4,optima,True,995,190,0.0017922999995789723,True
+voraz,20,200,22,4,factible sin garantia de optimalidad,True,995,190,8.950000028562499e-05,False
+fuerza bruta,20,200,22,5,optima,True,995,190,1.1749681999999666,True
+programacion dinamica,20,200,22,5,optima,True,995,190,0.0005914000003031106,True
+voraz,20,200,22,5,factible sin garantia de optimalidad,True,995,190,2.0000000404252205e-05,False
+fuerza bruta,20,200,33,1,optima,True,678,193,1.136372300000403,True
+programacion dinamica,20,200,33,1,optima,True,678,193,0.0005609999998341664,True
+voraz,20,200,33,1,factible sin garantia de optimalidad,True,678,193,2.029999996011611e-05,False
+fuerza bruta,20,200,33,2,optima,True,678,193,1.015729800000372,True
+programacion dinamica,20,200,33,2,optima,True,678,193,0.0005594000003839028,True
+voraz,20,200,33,2,factible sin garantia de optimalidad,True,678,193,2.2899999748915434e-05,False
+fuerza bruta,20,200,33,3,optima,True,678,193,1.06077489999916,True
+programacion dinamica,20,200,33,3,optima,True,678,193,0.0009264000000257511,True
+voraz,20,200,33,3,factible sin garantia de optimalidad,True,678,193,2.1799999558425043e-05,False
+fuerza bruta,20,200,33,4,optima,True,678,193,1.0821960000002946,True
+programacion dinamica,20,200,33,4,optima,True,678,193,0.0005227999999988242,True
+voraz,20,200,33,4,factible sin garantia de optimalidad,True,678,193,1.9299999621580355e-05,False
+fuerza bruta,20,200,33,5,optima,True,678,193,1.2886497999998028,True
+programacion dinamica,20,200,33,5,optima,True,678,193,0.0009752999994816491,True
+voraz,20,200,33,5,factible sin garantia de optimalidad,True,678,193,3.009999909409089e-05,False
