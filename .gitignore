@@ -1,0 +1,17 @@
+
+# Carpetas de datos y resultados
+datos/
+resultados/
+
+# Archivos temporales de Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
